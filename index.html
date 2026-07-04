@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Shrawani Baby ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:linear-gradient(135deg,#ff5f9e,#ff8dc7,#ffd4e8);
+overflow-x:hidden;
+scroll-behavior:smooth;
+color:white;
+}
+
+section{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+padding:30px;
+text-align:center;
+}
+
+h1{
+font-size:45px;
+margin-bottom:20px;
+}
+
+p{
+font-size:22px;
+max-width:700px;
+line-height:1.7;
+}
+
+button{
+padding:15px 40px;
+font-size:20px;
+border:none;
+border-radius:50px;
+margin:15px;
+cursor:pointer;
+transition:.4s;
+}
+
+#yes{
+background:#00c853;
+color:white;
+}
+
+#no{
+background:#ff1744;
+color:white;
+position:relative;
+}
+
+.option{
+background:white;
+color:#ff4081;
+width:300px;
+padding:18px;
+margin:12px;
+border-radius:15px;
+font-size:20px;
+cursor:pointer;
+}
+
+.option:hover{
+transform:scale(1.05);
+}
+
+input{
+padding:15px;
+width:300px;
+font-size:18px;
+border-radius:10px;
+border:none;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section>
+
+<h1>❤️ My Shrawani Baby ❤️</h1>
+
+<p>
+
+Aaj maine gusse me tum par chillaya...
+
+Aur mujhe us baat ka bahut regret hai...
+
+Main kabhi bhi tumhe hurt nahi karna chahta...
+
+Main sirf itna kehna chahta hu...
+
+I Love You So Much ❤️
+
+Please mujhe maaf kar do...
+
+</p>
+
+</section>
+
+<section>
+
+<h1>😂 Puzzle No.1</h1>
+
+<p>
+
+Main kis cheez ke bina ek second bhi nahi reh sakta?
+
+</p>
+
+<div class="option" onclick="wrong()">
+Pizza 🍕
+
+</div>
+
+<div class="option" onclick="right()">
+❤️ Shrawani Baby ❤️
+
+</div>
+
+<div class="option" onclick="wrong()">
+Mobile
+
+</div>
+
+</section>
+
+<section>
+
+<h1>🥹 Puzzle No.2</h1>
+
+<p>
+
+Mere Dil ka Password?
+
+</p>
+
+<div class="option" onclick="wrong()">
+1234
+
+</div>
+
+<div class="option" onclick="wrong()">
+Love
+
+</div>
+
+<div class="option" onclick="right()">
+
+❤️ Shrawani Baby ❤️
+
+</div>
+
+</section>
+
+<section>
+
+<h1>💍 Shrawani Baby...</h1>
+
+<p>
+
+Main perfect nahi hu...
+
+Kabhi galti karta hu...
+
+Kabhi gussa bhi...
+
+Par...
+
+Main tumse hamesha pyaar karta rahunga...
+
+Will You Marry Me?
+
+❤️🥹💍
+
+</p>
+
+<button id="yes" onclick="yesClick()">
+
+YES ❤️
+
+</button>
+
+<button id="no">
+
+NO 😅
+
+</button>
+
+</section>
+
+<script>
+
+function right(){
+
+alert("Yayyyy ❤️ Correct Answer");
+
+}
+
+function wrong(){
+
+alert("Hehehe 😂 Wrong Answer");
+
+}
+
+let count=0;
+
+let no=document.getElementById("no");
+
+no.addEventListener("click",()=>{
+
+count++;
+
+if(count<=2){
+
+no.style.position="absolute";
+
+no.style.left=Math.random()*250+"px";
+
+no.style.top=Math.random()*250+"px";
+
+}else{
+
+let reason=prompt("Aww 🥺 Reason bataogi?");
+
+alert("Thank you ❤️ Main tumhari feelings ki respect karta hu.");
+
+}
+
+});
+
+function yesClick(){
+
+document.body.innerHTML=`
+
+<section style="height:100vh;background:black;color:white;display:flex;justify-content:center;align-items:center;flex-direction:column;">
+
+<h1 style="font-size:60px;">
+
+🎉 YAYYYYY ❤️
+
+</h1>
+
+<h2>
+
+Shrawani Baby Ne Haa Bol Di 💍❤️
+
+</h2>
+
+<h3>
+
+I Love You Forever ❤️
+
+</h3>
+
+</section>
+
+`;
+
+}
+
+</script>
+
+</body>
+</html>
